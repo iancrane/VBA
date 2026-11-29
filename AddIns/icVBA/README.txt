@@ -56,7 +56,7 @@ They use AddIns\Shared beside the icVBA folder in this checkout. For other
 workbooks, icVBA prefers an existing Shared folder under the applicable
 T:\git\VBA\AddIns, T:\git\VBA\Distribution, or T:\git\VBA\Services root.
 If T:\git\VBA\AddIns exists, LR, OfficeConnector, OfficeConnectorImport,
-and icVisionsLogHelper use its LR, OC, OCI, and LogHelper folders respectively
+and icLogHelper use its LR, OC, OCI, and LogHelper folders respectively
 for project-specific files.
 
 icVBA reads and writes files directly on disk. To import source from a Git

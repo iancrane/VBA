@@ -57,7 +57,7 @@ Private Function GetAddInSourceDirectory() As String
 		Case "LR":                    GetAddInSourceDirectory = SubDir("LR")
 		Case "OfficeConnector":       GetAddInSourceDirectory = SubDir("OC")
 		Case "OfficeConnectorImport": GetAddInSourceDirectory = SubDir("OCI")
-		Case "icVisionsLogHelper":     GetAddInSourceDirectory = SubDir("LogHelper")
+		Case "icLogHelper":     GetAddInSourceDirectory = SubDir("LogHelper")
 		Case Else:                    GetAddInSourceDirectory = SubDir(WorkbookName)
 	End Select
 
@@ -84,7 +84,7 @@ End Function
 Private Function GetClassification() As emdProjectClassification
 
 	Select Case WorkbookName
-		Case "LR", "OfficeConnector", "OfficeConnectorImport", "icVisionsLogHelper"
+		Case "icVBA", "icLogHelper"
 			GetClassification = AddIn
 		Case Else
 			If InStr(1, Workbook.Path & "\", "\Distribution\VB6\", vbTextCompare) > 0 Then
